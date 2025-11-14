@@ -1,0 +1,202 @@
+::selection {
+  background-color: #db98b8; /* Hintergrundfarbe des markierten Textes */
+  color: #fff; /* Textfarbe des markierten Textes */
+}
+
+body {
+  font-family: "montserrat", sans-serif;
+}
+
+.headervideo {
+  position: relative; /* Änderung der Position auf relative */
+  width: 100%; /* Volle Breite des übergeordneten Containers einnehmen */
+  overflow: hidden; /* Überlauf verbergen */
+}
+
+.phone-text {
+  font-size: 10%;
+}
+
+video {
+  width: 100%; /* Volle Breite des übergeordneten Containers einnehmen */
+  height: auto; /* Automatische Höhe beibehalten, um das Seitenverhältnis zu bewahren */
+}
+
+.montserrat {
+  font-family: "montserrat", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.montserrat-thin {
+  font-family: "montserrat", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.montserrat-bold {
+  font-family: "montserrat", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  color: #fff;
+}
+
+.section2-title {
+  width: 20%;
+  height: auto;
+}
+
+.flavours-title {
+  margin-bottom: 5%;
+}
+
+.main-popcorn {
+  max-width: 70%;
+}
+
+.one-popcorn {
+  width: 600px;
+}
+
+@media screen and (max-width: 700px) {
+  .one-popcorn {
+    width: 400px;
+  }
+  .headervideo {
+    margin-top: 35%;
+  }
+  .phone-text {
+    font-size: 1%;
+  }
+  .green-title._3 {
+    font-size: 20px;
+  }
+}
+
+.popcorn-img {
+  margin-left: 70px;
+  margin-top: 60px;
+}
+
+.logo {
+  max-width: 170px;
+  max-height: auto;
+}
+
+.popcorn-slides {
+  position: relative;
+  margin-top: 30px;
+  display: flex; /* Ändert display von block zu flex */
+  justify-content: center; /* Zentriert die Inhalte horizontal */
+  flex-wrap: wrap; /* Erlaubt das Umbrücken der Elemente */
+}
+
+.popcorn-item {
+  display: flex;
+  flex-direction: column; /* Richtet die Inhalte vertikal aus */
+  align-items: center; /* Zentriert die Inhalte horizontal */
+  margin: 0 30px;
+}
+
+.popcorn-slides img {
+  width: 100%;
+  max-width: 300px; /* Begrenzung der maximalen Breite */
+}
+
+.popcorn-title {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.htag {
+  margin-bottom: 10%;
+}
+
+.vimeo-section {
+  background-color: #f3b6d3;
+}
+
+/* Kontakt */
+
+.last-foot {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+}
+
+.last-foot a {
+  margin-left: 10px;
+  margin-right: 10px;
+  transition: 0.3s;
+}
+
+.last-foot a:hover {
+  color: #fff;
+}
+
+.impress-tag {
+  font-size: 20px;
+}
+
+/* Vimeo */
+
+.vimeo-link {
+  margin-top: 30px;
+  display: inline-block;
+  text-align: center;
+  position: relative;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+.vimeo-link img {
+  width: 100%;
+  height: auto;
+}
+.vimeo-link:hover {
+  transform: translateY(-5px);
+}
+.vimeo-link .playstate-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 64px;
+  height: 64px;
+  background: url("https://www.iconfinder.com/data/icons/media-player-ui/512/Media-Icon-23-512.png")
+    no-repeat center center;
+  background-size: cover;
+  border: none;
+}
+.vimeo-link .content {
+  background: #8f6b7c;
+  padding: 10px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.vimeo-link .content .text {
+  display: flex;
+  align-items: center;
+}
+.vimeo-link .content .text .play-icon {
+  width: 24px;
+  height: 24px;
+  background: url("https://www.iconfinder.com/data/icons/media-player-ui/512/Media-Icon-23-512.png")
+    no-repeat center center;
+  background-size: cover;
+  margin-right: 8px;
+}
+.vimeo-link .content .text span {
+  font-size: 14px;
+}
+.vimeo-link .content .duration {
+  font-size: 14px;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
